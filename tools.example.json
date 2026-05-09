@@ -1,0 +1,12 @@
+[
+  {
+    "name": "ripgrep",
+    "description": "Search text quickly",
+    "command_template": "rg --line-number {query} {path}"
+  },
+  {
+    "name": "pytest_one",
+    "description": "Run one test path",
+    "command_template": "pytest -q {target}"
+  }
+]
